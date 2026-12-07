@@ -6,9 +6,10 @@ import numpy as np
 import pandas as pd
 from scipy.spatial.transform import Rotation
 
-ROOT = Path(__file__).resolve().parent.parent  # the finalpaper package
-DATA = ROOT.parent / "data"
-RESULTS = ROOT / "experiments" / "results"
+HERE = Path(__file__).resolve().parent          # src/finalpaper/experiments
+ROOT = HERE.parents[2]                          # the finalpaper uv project
+DATA = ROOT.parent / "data"                     # repository-root data folder
+RESULTS = HERE / "results"
 FIGURES = ROOT / "paper" / "figures"
 
 HZ = 10

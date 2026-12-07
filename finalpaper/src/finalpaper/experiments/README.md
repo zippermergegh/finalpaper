@@ -1,6 +1,6 @@
 # Experiments
 
-Code for the paper in `../paper`. It needs Python 3.12 and the packages in `requirements.txt`. Everything runs on a CPU. The data come from `../../data/flights.csv` (the repository-root `data` folder), which is stored with Git LFS.
+Code for the paper in `finalpaper/paper` (three levels up). It needs Python 3.12 and the packages in `requirements.txt`. Everything runs on a CPU. The data come from `data/flights.csv` in the repository root, which is stored with Git LFS. Run the scripts from inside this folder.
 
 | File | Purpose |
 |---|---|
