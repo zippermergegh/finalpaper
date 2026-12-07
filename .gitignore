@@ -12,3 +12,8 @@ wheels/
 target/
 
 uv.lock
+finalpaper/paper/overleaf_upload.zip
+
+finalpaper/lectures/
+finalpaper/paper/
+PLAN.md
